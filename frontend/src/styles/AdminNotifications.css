@@ -1,0 +1,46 @@
+.notify-page{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#081022;
+}
+
+.notify-box{
+  width:520px;
+  background:white;
+  padding:40px;
+  border-radius:24px;
+}
+
+.notify-box h1{
+  text-align:center;
+  color:#d4af37;
+  margin-bottom:24px;
+}
+
+.notify-box input,
+.notify-box textarea,
+.notify-box select{
+  width:100%;
+  margin-bottom:16px;
+  padding:14px;
+  border:1px solid #ddd;
+  border-radius:14px;
+  font-size:16px;
+}
+
+.notify-box button{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:14px;
+  background:linear-gradient(135deg,#f8d86f,#c89410);
+  font-weight:700;
+  cursor:pointer;
+}
+
+.notify-msg{
+  text-align:center;
+  margin-top:16px;
+}

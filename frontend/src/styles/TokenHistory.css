@@ -1,0 +1,127 @@
+.token-history-page {
+  min-height: 100vh;
+  padding: 40px 20px 64px;
+  background:
+    radial-gradient(circle at top right, rgba(212, 175, 55, 0.14), transparent 24%),
+    linear-gradient(150deg, #070b14 0%, #0b1326 100%);
+  color: #f6edd1;
+}
+
+.token-history-shell {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+}
+
+.token-history-header {
+  margin-bottom: 28px;
+  padding: 28px;
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.token-history-header span {
+  color: #e6bd35;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.token-history-header h1 {
+  margin: 10px 0 12px;
+  color: #f7d85d;
+  font-size: clamp(34px, 5vw, 56px);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.token-history-header p,
+.token-history-empty {
+  color: #d5d0c5;
+}
+
+.token-history-list {
+  display: grid;
+  gap: 18px;
+}
+
+.token-history-card {
+  padding: 24px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(212, 175, 55, 0.18);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.28);
+}
+
+.token-history-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.token-history-top h2 {
+  margin: 0 0 6px;
+  color: #fff8e6;
+}
+
+.token-history-top p,
+.token-history-grid small {
+  margin: 0;
+  color: #c9c3b8;
+}
+
+.token-history-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.token-history-grid strong {
+  display: block;
+  margin-top: 6px;
+  color: #ffffff;
+}
+
+.token-status {
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.token-status-success {
+  background: rgba(32, 166, 88, 0.2);
+  color: #9cf0bd;
+}
+
+.token-status-created,
+.token-status-pending {
+  background: rgba(212, 175, 55, 0.18);
+  color: #f6d574;
+}
+
+.token-status-failed,
+.token-status-cancelled {
+  background: rgba(190, 68, 68, 0.2);
+  color: #ffb5b5;
+}
+
+.token-failure {
+  margin: 18px 0 0;
+  color: #ffb5b5;
+}
+
+@media (max-width: 860px) {
+  .token-history-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .token-history-top,
+  .token-history-grid {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+}

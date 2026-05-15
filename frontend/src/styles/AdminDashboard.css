@@ -1,0 +1,46 @@
+.admin-page{
+  min-height:100vh;
+  padding:50px;
+  background:radial-gradient(circle,#1a2444,#0b1020);
+  color:white;
+}
+
+.admin-page h1{
+  text-align:center;
+  color:#d4af37;
+  font-size:58px;
+  margin-bottom:40px;
+}
+
+.stats-grid{
+  max-width:1300px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.stat-card{
+  background:white;
+  color:#111;
+  border-radius:24px;
+  padding:30px;
+  text-align:center;
+  box-shadow:0 15px 35px rgba(0,0,0,.25);
+}
+
+.stat-card h2{
+  font-size:42px;
+  color:#b8860b;
+  margin-bottom:10px;
+}
+
+.stat-card p{
+  font-size:18px;
+}
+
+.loading{
+  color:white;
+  text-align:center;
+  margin-top:100px;
+}

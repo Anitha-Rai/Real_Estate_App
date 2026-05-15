@@ -1,0 +1,66 @@
+.admin-users-page{
+  min-height:100vh;
+  padding:40px;
+  background:#09111f;
+  color:white;
+}
+
+.admin-users-page h1{
+  text-align:center;
+  color:#d4af37;
+  font-size:52px;
+  margin-bottom:30px;
+}
+
+.search-box{
+  display:block;
+  width:420px;
+  max-width:100%;
+  margin:0 auto 30px;
+  height:52px;
+  border:none;
+  border-radius:14px;
+  padding:0 18px;
+}
+
+.users-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:22px;
+}
+
+.user-card{
+  background:white;
+  color:#111;
+  border-radius:20px;
+  padding:24px;
+}
+
+.user-card h2{
+  margin-bottom:8px;
+}
+
+.user-card p{
+  margin-bottom:12px;
+  color:#555;
+}
+
+.role-tag{
+  display:inline-block;
+  padding:6px 12px;
+  border-radius:20px;
+  background:#eee;
+  font-weight:700;
+  margin-bottom:14px;
+}
+
+.user-card button{
+  width:100%;
+  border:none;
+  padding:12px;
+  border-radius:12px;
+  background:#d62828;
+  color:white;
+  font-weight:700;
+  cursor:pointer;
+}

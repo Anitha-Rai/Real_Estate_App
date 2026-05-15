@@ -1,0 +1,66 @@
+.notify-user-page{
+  min-height:100vh;
+  padding:40px;
+  background:#081022;
+  color:white;
+}
+
+.notify-user-page h1{
+  text-align:center;
+  color:#d4af37;
+  font-size:52px;
+  margin-bottom:35px;
+}
+
+.notify-list{
+  max-width:900px;
+  margin:auto;
+}
+
+.notify-item{
+  background:white;
+  color:#111;
+  padding:22px;
+  border-radius:18px;
+  margin-bottom:18px;
+}
+
+.notify-item.unread{
+  border-left:6px solid #d4af37;
+}
+
+.notify-item.read{
+  opacity:.75;
+}
+
+.notify-item h2{
+  margin-bottom:10px;
+}
+
+.notify-item p{
+  margin-bottom:10px;
+}
+
+.notify-item span{
+  display:inline-block;
+  padding:6px 12px;
+  background:#eee;
+  border-radius:20px;
+  font-size:14px;
+}
+
+.notify-item button{
+  float:right;
+  border:none;
+  padding:10px 14px;
+  border-radius:12px;
+  background:#1fa34a;
+  color:white;
+  cursor:pointer;
+}
+
+.empty-msg{
+  text-align:center;
+  color:#ccc;
+  font-size:22px;
+}
